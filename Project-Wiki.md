@@ -3,9 +3,13 @@
 This document represents the specification of software requirements for a software intended for recording appliance of the students to chose their wanted university for the Erasmus program. The requirements specification was created based on the initial user requirements submitted by the course teacher. The target group of the requirements specification is project managers who wil manage the dynamics of solution creation, programmers who need to implement a software solution, and testers who will verify that the solution truly meets the set requirements. In addition to being a basis for further development of the software solution.
 ## 1.2 Extent
 When students will need to make their wish list in foreign schools offered during the Erasmus program. The project offer a list of partner universities and faculties with their country. They will need to apply it somewhere to communicate with the international relation of their school.
+
 With this project, students will be able to log in and create their wish list of maximum 10 choices. This page will be shared with the university so it can be signed and validated by the Eramsus Office of Student Mobility.
+
 It also offers a page for the student to do his motivation letter to be chosen for the student mobility program, this document, when filled, is sent to the faculty's responsible programme administrator.
+
 When the student filled everything well and have been chosen for the Erasmus Program, he will be able to access to a Mobility Program Acceptance document which he has to sign to accept it.
+
 The verification of ECTS Points and Academic Records is also supported by this project in a way to follow on every point of his study program in his foreign school.
 Foreign schools also have a place on this project, they are able to use it for the Faculty Affiliation and Designation Form to make new relations.
 ## 1.3 Definitions, acronyms and abbreviations
@@ -22,6 +26,8 @@ In chapter 4, we define the non-functional requirements for Erasmus StudyAbroad 
 In chapter 5, we visualize how users interact with Erasmus StudyAbroad Platform by sketching a graphical user interface.
 # 2. General description
 ## 2.1 Product perspective
+Erasmus StudyAbroad Platform is designed as an independent software solution that is a replacement for the existing system (based on a spreadsheet) of the Student mobility administration. The software solution should contain a client application that will run on the end user's computer, while the database would be centralized due to the need to share data between the administrators, students, teachers and partner schools. Direct interaction with other systems that are not an integral par of Erasmus StudyAbroad Platform is not foreseen.
+
 ## 2.2 Product features
 ## 2.3 User characteristics
 ## 2.4 Limitations
