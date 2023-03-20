@@ -4,7 +4,7 @@ This document represents the specification of software requirements for a softwa
 ## 1.2 Extent
 When students will need to make their wish list in foreign schools offered during the Erasmus program. The project offer a list of partner universities and faculties with their country. They will need to apply it somewhere to communicate with the international relation of their school.
 
-With this project, students will be able to log in and create their wish list of maximum 10 choices. This page will be shared with the university so it can be signed and validated by the Eramsus Office of Student Mobility.
+With this project, students will be able to log in and create their wish list of maximum 3 choices. This page will be shared with the university so it can be signed and validated by the Eramsus Office of Student Mobility.
 
 It also offers a page for the student to do his motivation letter to be chosen for the student mobility program, this document, when filled, is sent to the faculty's responsible programme administrator.
 
@@ -28,8 +28,18 @@ In chapter 5, we visualize how users interact with Erasmus StudyAbroad Platform 
 ## 2.1 Product perspective
 Erasmus StudyAbroad Platform is designed as an independent software solution that is a replacement for the existing system (based on a spreadsheet) of the Student mobility administration. The software solution should contain a client application that will run on the end user's computer, while the database would be centralized due to the need to share data between the administrators, students, teachers and partner schools. Direct interaction with other systems that are not an integral par of Erasmus StudyAbroad Platform is not foreseen.
 
+Erasmus StudyAbroad Platform does not require the direct use of hardware or communication technologies. Any use of such resources is intended to be handled by the operating system or runtime environment.
 ## 2.2 Product features
+Future users of the Erasmus StudyAbroad Platform software solution expect the following features from the software:
+* Making a wish list of partner school
+* Being able to apply for the Mobility Program
+* Being able to make a new relation between international schools
+* Accept student request
+* Having a list of partner shcools
+* Sharing ECTS Verification and Academic Records
+* Getting a Mobility Program Acceptance Document
 ## 2.3 User characteristics
+The users who will use the Erasmus StudyAbroad Platform software are students, person of the European Office of Student Mobility and International Schools that want to participate in the programme. Given that all students will use the software in the same way and have the same level of rights, we can say that there is one role - _student_. Same for person of the European Office of Student Mobility, we can say that there is on role - _eosm_. However, each students and person from the European Office of Student Mobility to log into the application before use with their own user information, so that we can distinguish what things each person has done. For International Schools there will be one role and 2 different type of rights, the role will be - _school_; and the rights will be - _integrated_ and - _notIntegrated_
 ## 2.4 Limitations
 ## 2.5 The rest
 # 3. Functional requirements
