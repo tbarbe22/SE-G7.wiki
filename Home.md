@@ -1,0 +1,34 @@
+# 1. Introduction
+## 1.1 Purpose
+This document represents the specification of software requirements for a software intended for recording appliance of the students to chose their wanted university for the Erasmus program. The requirements specification was created based on the initial user requirements submitted by the course teacher. The target group of the requirements specification is project managers who wil manage the dynamics of solution creation, programmers who need to implement a software solution, and testers who will verify that the solution truly meets the set requirements. In addition to being a basis for further development of the software solution.
+## 1.2 Extent
+When students will need to make their wish list in foreign schools offered during the Erasmus program. The project offer a list of partner universities and faculties with their country. They will need to apply it somewhere to communicate with the international relation of their school. With this project, students will be able to log in and create their wish list of maximum 10 choices. This page will be shared with the university so it can be signed and validated by the Eramsus Office of Student Mobility.
+It also offers a page for the student to do his motivation letter to be chosen for the student mobility program, this document, when filled, is sent to the faculty's responsible programme administrator. When the student filled everything well and have been chosen for the Erasmus Program, he will be able to access to a Mobility Program Acceptance document which he has to sign to accept it. The verification of ECTS Points and Academic Records is also supported by this project in a way to follow on every point of his study program in his foreign school. Foreign schools also have a place on this project, they are able to use it for the Faculty Affiliation and Designation Form to make new relations.
+## 1.3 Definitions, acronyms and abbreviations
+Nothing to define
+## 1.4 References
+1. User Requirements, G7, Handling ERASMUS Students (FINAL version) : https://elf.foi.hr/pluginfile.php/202943/mod_resource/content/5/User%20Requirements%20-%20Handling%20ERASMUS%20Students.pdf
+## 1.5 Document structure
+In chapter 2, we put Erasmus StudyAbroad Platform in context and describe the interaction with users but also with other systems, software solutions, hardware, and communication technologies. Next, we briefly describe the basic functions that the Erasmus StudyAbroad Platform will perform, the characteristics of the users who will use the software, and the limitations that may affect the development of the software solution itself.
+
+In chapter 3, we define the functional requirements for Erasmus StudyAbroad Platform at a level of detail that is sufficient for developpers to begin implementing solutions, and for testers to design test cases.
+
+In chapter 4, we define the non-functional requirements for Erasmus StudyAbroad Platform that developers should consider when choosing implementation technologies and approaches.
+
+In chapter 5, we visualize how users interact with Erasmus StudyAbroad Platform by sketching a graphical user interface.
+# 2. General description
+## 2.1 Product perspective
+## 2.2 Product features
+## 2.3 User characteristics
+## 2.4 Limitations
+## 2.5 The rest
+# 3. Functional requirements
+## 3.1 Dynamics of request realization
+# 4. Non-functional requirements
+## 4.1 Software layout
+## 4.2 Usability of software
+## 4.3 Software performance
+## 4.4 Software execution and environment
+## 4.5 Security and Policy
+## 4.6 The rest
+# 5.1 Screenshots
