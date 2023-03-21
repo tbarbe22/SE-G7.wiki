@@ -13,7 +13,9 @@ When the student filled everything well and have been chosen for the Erasmus Pro
 The verification of ECTS Points and Academic Records is also supported by this project in a way to follow on every point of his study program in his foreign school.
 Foreign schools also have a place on this project, they are able to use it for the Faculty Affiliation and Designation Form to make new relations.
 ## 1.3 Definitions, acronyms and abbreviations
-Nothing to define
+* _EOSM_ - the European Office of Student Mobility
+
+* _FPA_ - Faculty Programme Administator
 ## 1.4 References
 1. User Requirements, G7, Handling ERASMUS Students (FINAL version) : https://elf.foi.hr/pluginfile.php/202943/mod_resource/content/5/User%20Requirements%20-%20Handling%20ERASMUS%20Students.pdf
 ## 1.5 Document structure
@@ -39,9 +41,9 @@ Future users of the Erasmus StudyAbroad Platform software solution expect the fo
 * Sharing ECTS Verification and Academic Records
 * Getting a Mobility Program Acceptance Document
 ## 2.3 User characteristics
-The users who will use the Erasmus StudyAbroad Platform software are students, person of the European Office of Student Mobility and International Schools that want to participate in the programme. Given that all students will use the software in the same way and have the same level of rights, we can say that there is one role - _student_. Same for person of the European Office of Student Mobility, we can say that there is on role - _eosm_. However, each students and person from the European Office of Student Mobility to log into the application before use with their own user information, so that we can distinguish what things each person has done. For International Schools there will be one role and 2 different type of rights, the role will be - _school_; and the rights will be - _integrated_ and - _notIntegrated_
+The users who will use the Erasmus StudyAbroad Platform software are students, person of the European Office of Student Mobility and International Schools that want to participate in the programme. Given that all students will use the software in the same way and have the same level of rights, we can say that there is one role - _student_. Same for person of the European Office of Student Mobility, we can say that there is on role - _eosm_. Also for Faculty Programme Administrator, we can define one role - _fpa_ . However, each students and person from the European Office of Student Mobility to log into the application before use with their own user information, so that we can distinguish what things each person has done. For International Schools there will be one role and 2 different type of rights, the role will be - _school_; and the rights will be - _integrated_ and - _notIntegrated_
 ## 2.4 Limitations
-Given that th Erasmus StudyAbroad Platform software solution involves working with students' private choices (school choices done on the platform) it is necessary to ensure that only authorized persons (people from the European Office of Student Mobility) have access to said data. With regard to the problem domain and the characteristics of the solution, existence of additional restrictions was not observed: it is not a security-critical domain; interaction with other systems is not direct and does not significantly affect the development of the software solution itself; the hardware characteristics of today's computers are more than sufficient for working with the software. The contractor is expected to develop the Erasmus StudyAbroad Platform solution in accordance with the good practices of the profession, however, the client does not set specific restrictions regarding the methodological approach, tools, and production technology.
+Given that the Erasmus StudyAbroad Platform software solution involves working with students' private choices (school choices done on the platform) it is necessary to ensure that only authorized persons (people from the European Office of Student Mobility) have access to said data. With regard to the problem domain and the characteristics of the solution, existence of additional restrictions was not observed: it is not a security-critical domain; interaction with other systems is not direct and does not significantly affect the development of the software solution itself; the hardware characteristics of today's computers are more than sufficient for working with the software. The contractor is expected to develop the Erasmus StudyAbroad Platform solution in accordance with the good practices of the profession, however, the client does not set specific restrictions regarding the methodological approach, tools, and production technology.
 ## 2.5 Assumptions and dependencies
 The model for handling ERASMUS students work within the framework of the continuous handling of ERASMUS students is predefined and is not subject to changes in the current academic year, therefore no extraordinary changes to the reuirements are expected. Also, during the development period of the Erasmus StudyAbroad Platform software solution, no such changes are expected in the selected technology that would cause changes at the level of software requirements.
 ## 2.6 The rest
@@ -50,12 +52,66 @@ There is no need to elaborate additional aspects.
 Identifier | FR-1
 |-|-|
 Claim | The system will allow data access only to authenticated users.
-Explanation | The Evaluation Manager must restrict access to sensitive student data (results and evaluation points, and grade) so that only authorized persons (teachers on
-the course) can read and enter them.
+Explanation | The Erasmus StudyAbroad Platform must restrict access to sensitive student data (whish list, phone number, home address) so that only authorized persons (person from the EOSM and FPA) can read them.
 Verification Method | Entering correct user data should result in successful authentication and enable the user to continue working in the system. In case of incorrect user data, authentication should be unsuccessful and work in the system will not be possible.
 Priority [1-5] | 1
-Source |Teachers of the program engineering course
+Source | Teachers of the program engineering course
 
+Identifier | FR-2
+|-|-|
+Claim | The system will enable the display of students wishing to go to a school
+Explanation | The FPA of the International School must be able to see the students that chose the school at all times in order to be able to decide which student will be able to come.
+Verification Method | The list of students who chosed the school should be visible to the FPA of the specific school.
+Priority [1-5] | 1
+Source | Teachers of the program engineering course
+
+Identifier | FR-3
+|-|-|
+Claim | The system will allow a FPA to enter his information and his school informations to allow the school to participate in the program.
+Explanation | The Erasmus StudyAbroad Platform should be able to provide a form on which a new school can fill its informations and give informations of the Faculty programme administrator in order to participate in the programme
+Verification Method | Entering correct data as an FPA
+Priority [1-5] | 1
+Source | Teachers of the program engineering course
+
+Identifier | FR-4
+|-|-|
+Claim | The system will allow students to fill a motivation letter to request a participation in the mobility program.
+Explanation | The Erasmus StudyAbroad Platform offer a possibility to students to fill a motivation letter in order to participate in the mobility program.
+Verification Method | Entering correct data while being registered as a student
+Priority [1-5] | 1
+Source | Teachers of the program engineering course
+
+Identifier | FR-5
+|-|-|
+Claim | The system will allow FPA to enter the University Verification of ECTS points and Academic Records.
+Explanation | The FPA will be able to fill data in a form in aim to verify that the student is well studying in the school and how much ECTS he has achieved.
+Verification Method | A user logged in as an FPA enter the correct data and then see if the student is related to what is entered.
+Priority [1-5] | 1
+Source | Teachers of the program engineering course
+
+Identifier | FR-6
+|-|-|
+Claim | The system will allow students to access to a Catalogue of Partner Universities and Faculties.
+Explanation | The student is able to have access to a Catalogue of every Partner Universites and Faculties which he will be able to choose.
+Verification Method | Be logged as a Student and access to the page, and see if there is a catalogue of every Partner Universities and Faculties.
+Priority [1-5] | 1
+Source | Teachers of the program engineering course
+
+Identifier | FR-7
+|-|-|
+Claim | The system will allow the student to access to a page where he is able to make a whish list of 3 different schools.
+Explanation | The student will have access to a list of countries and will have to tick the country he wants to choose and fill the university name and the faculty name of each of his choices. Then he can fill the priority list as he want from his most wanted one to his less wanted
+Verification Method | Be logged in as a student and fill it with good informations.
+Priority [1-5] | 1
+Source | Teachers of the program engineering course
+
+Identifier | FR-8
+|-|-|
+Claim | The system will allow FPA to enter the University Verification of ECTS points and Academic Records.
+Explanation | The FPA will be able to fill data in a form in aim to verify that the student is well studying in the school and how much ECTS he has achieved.
+Verification Method | A user logged in as an FPA enter the correct data and then see if the student is related to what is entered.
+Priority [1-5] | 1
+Source | Teachers of the program engineering course
 ## 3.1 Dynamics of request realization
 # 4. Non-functional requirements
 ## 4.1 Software layout
