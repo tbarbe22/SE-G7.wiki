@@ -59,7 +59,7 @@ Source | Teachers of the program engineering course
 
 Identifier | FR-2
 |-|-|
-Claim | The system will enable the display of students wishing to go to a school
+Claim | The system will enable the display of students wishing to go to a school.
 Explanation | The FPA of the International School must be able to see the students that chose the school at all times in order to be able to decide which student will be able to come.
 Verification Method | The list of students who chosed the school should be visible to the FPA of the specific school.
 Priority [1-5] | 1
@@ -123,12 +123,23 @@ Source | Teachers of the program engineering course
 ## 3.1 Dynamics of request realization
 In the initial version of the software, only requests with the highest priority will be implemented.
 That includes:
-* **FR-1**
-* **FR-1**
-* **FR-1**
-* **FR-1**
-* **FR-1**
-* **FR-1**
+* **FR-1** - The system will allow data access only to authenticated users.
+
+* **FR-2** - The system will enable the display of students wishing to go to a school.
+
+* **FR-3** - The system will allow a FPA to enter his information and his school informations to allow the school to participate in the program.
+
+* **FR-4** - The system will allow students to fill a motivation letter to request a participation in the mobility program.
+
+* **FR-5** - The system will allow FPA to enter the University Verification of ECTS points and Academic Records.
+
+* **FR-6** - The system will allow students to access to a Catalogue of Partner Universities and Faculties.
+
+* **FR-7** - The system will allow the student to access to a page where he is able to make a whish list of 3 different schools.
+
+* **FR-8** - The system will allow EOSM administrator to send an acceptance document to the student for the mobility program.
+
+* **FR-9** - The system will allow student to read the acceptance document after it is sent by the EOSM administrator.
 # 4. Non-functional requirements
 ## 4.1 Software layout
 NFR-1 - The system will interact with the user via a graphical interface.
