@@ -107,12 +107,28 @@ Source | Teachers of the program engineering course
 
 Identifier | FR-8
 |-|-|
-Claim | The system will allow FPA to enter the University Verification of ECTS points and Academic Records.
-Explanation | The FPA will be able to fill data in a form in aim to verify that the student is well studying in the school and how much ECTS he has achieved.
-Verification Method | A user logged in as an FPA enter the correct data and then see if the student is related to what is entered.
+Claim | The system will allow EOSM administrator to send an acceptance document to the student for the mobility program.
+Explanation | The FPA will be able to send to the student an acceptance document on wich the student can see where he has been accepted with the signature of the FPA the date of approval and a stamp.
+Verification Method | Been logged in as an FPA and filling a student acceptance document with a university he chose and sign it with the date and a stamp.
+Priority [1-5] | 1
+Source | Teachers of the program engineering course
+
+Identifier | FR-9
+|-|-|
+Claim | The system will allow student to read the acceptance document after it is sent by the EOSM administrator.
+Explanation | The student will have access to the acceptance document and will be able to sign it or not if the choice of the EOSM administrator is satisfying him. He can refuse to sign and then the entire application is ruined.
+Verification Method | Go to an acceptance document received by the student logged in and sign it to approve it.
 Priority [1-5] | 1
 Source | Teachers of the program engineering course
 ## 3.1 Dynamics of request realization
+In the initial version of the software, only requests with the highest priority will be implemented.
+That includes:
+* **FR-1**
+* **FR-1**
+* **FR-1**
+* **FR-1**
+* **FR-1**
+* **FR-1**
 # 4. Non-functional requirements
 ## 4.1 Software layout
 NFR-1 - The system will interact with the user via a graphical interface.
