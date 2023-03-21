@@ -47,12 +47,26 @@ The model for handling ERASMUS students work within the framework of the continu
 ## 2.6 The rest
 There is no need to elaborate additional aspects.
 # 3. Functional requirements
+
 ## 3.1 Dynamics of request realization
 # 4. Non-functional requirements
 ## 4.1 Software layout
+NFR-1 - The system will interact with the user via a graphical interface.
+
+NFR-2 - The system will follow a formal/corporate graphical interface style.
 ## 4.2 Usability of software
+NFR-3 - The system will offer mechanism that will reduce the possibility of errors when a student is doing his whish list.
 ## 4.3 Software performance
+NFR-4 - The system will always be available 24 hours a day for the whole year.
+
+NFR-5 - The system will provide the possibility of simultaneous use by at least 5 users.
 ## 4.4 Software execution and environment
+NFR-6 – The system should work on computers with Windows 10 or a newer operating system
+installed.
 ## 4.5 Security and Policy
+NFR-7 - The system will only allow students to access their own wish list.
+
+NFR-8 - The system will use student data in accordance with the provisions of the GDPR.
 ## 4.6 The rest
+No additional non-functional requirements have been identified.
 # 5.1 Screenshots
