@@ -47,7 +47,13 @@ The model for handling ERASMUS students work within the framework of the continu
 ## 2.6 The rest
 There is no need to elaborate additional aspects.
 # 3. Functional requirements
-
+Identifier | FR-1
+-|- Claim | The system will allow data access only to authenticated users.
+Explanation | The Evaluation Manager must restrict access to sensitive student data (results and evaluation points, and grade) so that only authorized persons (teachers on
+the course) can read and enter them.
+Verification Method | Entering correct user data should result in successful authentication and enable the user to continue working in the system. In case of incorrect user data, authentication should be unsuccessful and work in the system will not be possible.
+Priority [1-5] | 1
+Source | Teachers of the program engineering course
 ## 3.1 Dynamics of request realization
 # 4. Non-functional requirements
 ## 4.1 Software layout
