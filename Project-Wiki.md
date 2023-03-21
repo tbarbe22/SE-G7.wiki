@@ -24,8 +24,6 @@ In chapter 2, we put Erasmus StudyAbroad Platform in context and describe the in
 In chapter 3, we define the functional requirements for Erasmus StudyAbroad Platform at a level of detail that is sufficient for developpers to begin implementing solutions, and for testers to design test cases.
 
 In chapter 4, we define the non-functional requirements for Erasmus StudyAbroad Platform that developers should consider when choosing implementation technologies and approaches.
-
-In chapter 5, we visualize how users interact with Erasmus StudyAbroad Platform by sketching a graphical user interface.
 # 2. General description
 ## 2.1 Product perspective
 Erasmus StudyAbroad Platform is designed as an independent software solution that is a replacement for the existing system (based on a spreadsheet) of the Student mobility administration. The software solution should contain a client application that will run on the end user's computer, while the database would be centralized due to the need to share data between the administrators, students, teachers and partner schools. Direct interaction with other systems that are not an integral par of Erasmus StudyAbroad Platform is not foreseen.
@@ -160,4 +158,3 @@ NFR-7 - The system will only allow students to access their own wish list.
 NFR-8 - The system will use student data in accordance with the provisions of the GDPR.
 ## 4.6 The rest
 No additional non-functional requirements have been identified.
-# 5.1 Screenshots
